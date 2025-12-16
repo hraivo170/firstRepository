@@ -8,6 +8,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <div id="jumpscare">
+    <img src="jumpscare.jpg" alt="Jumpscare">
+</div>
+
+<audio id="scareSound" src="scream.mp3"></audio>
+
     <div class="container">
         <header>
             <h1>Priecīgus Ziemassvētkus! 🎄</h1>
@@ -42,5 +49,19 @@
         });
     </script>
    
+   <script>
+document.getElementById('greetingBtn').addEventListener('click', function() {
+    const jumpscare = document.getElementById('jumpscare');
+    const sound = document.getElementById('scareSound');
+
+    jumpscare.style.display = 'flex';
+    sound.play();
+
+    // Paslēpt pēc 2 sekundēm (ja vēlies)
+    setTimeout(() => {
+        jumpscare.style.display = 'none';
+    }, 2000);
+});
+</script>
 </body>
 </html>
