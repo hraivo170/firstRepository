@@ -1,11 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Priecīgus Ziemassvētkus!</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div class="container">
+        <header>
+            <h1>Priecīgus Ziemassvētkus! 🎄</h1>
+            <p>Lai svētki ir pilni prieka, mīlestības un brīnumu ✨</p>
+        </header>
+
+        <section class="icons">
+            <span class="icon">⭐</span>
+            <span class="icon">🎁</span>
+            <span class="icon">🎄</span>
+            <span class="icon">🔔</span>
+            <span class="icon">🍪</span>
+            <span class="icon">❄️</span>
+        </section>
+
+        <section>
+            <!-- Poga, kurai būs pievienota JavaScript funkcionalitāte -->
+            <button id="greetingBtn" class="button">Nospied, lai saņemtu sveicienu!</button>
+            <p id="greetingMessage" style="display:none;">🎅 Priecīgus Ziemassvētkus! Lai tava sirds ir piepildīta ar mīlestību un prieku! 💖</p>
+        </section>
+
+        <footer>
+            <p>🎉 Priecīgus svētkus un laimīgu Jauno gadu! 🎆</p>
+        </footer>
+    </div>
+
+    <script>
+         document.getElementById('greetingBtn').addEventListener('click', function() {
+            const message = document.getElementById('greetingMessage');
+            message.style.display = 'block'; // Parādīt sveicienu
+            this.style.display = 'none'; // Paslēpt pogu
+        });
+    </script>
+   
 </body>
 </html>

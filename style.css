@@ -1,0 +1,84 @@
+/* Vispārējie stili */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Galvenais konteineris */
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Galvene */
+header {
+    background-color: #2a9d8f;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+header p {
+    font-size: 1.5rem;
+}
+
+/* Ikonas */
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.icon {
+    padding: 10px;
+    background-color: #e9c46a;
+    border-radius: 50%;
+    font-size: 2.5rem;
+}
+
+/* Poga */
+.button {
+    background-color: #e76f51;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #f4a261;
+}
+
+/* Pēdējā sadaļa */
+footer {
+    background-color: #2a9d8f;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+/* Slepenais sveiciens */
+#helloMessage {
+    display: none;
+}
